@@ -1,0 +1,4 @@
+[] Reflactor agent --> A node that can reflect upon the response it generated
+    - makes it more relaiable
+    - makes it less error prone
+    

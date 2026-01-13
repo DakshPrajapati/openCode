@@ -1,0 +1,7 @@
+class ModelName(Base):
+    __tablename__ = "TableName" #usually try to maintain the name as model class and table
+
+    id = Column(Integer, primary_key=True, index=True)
+    topic = Column(String, index=True)
+    status = Column(String, default='PENDING')
+    result = Column(String, nullable=True)

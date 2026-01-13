@@ -1,0 +1,30 @@
+FastAPI
+    eventloop
+    multithreading
+    asyincio
+    middlewares
+    db performance
+        asyncpg
+        lazy vs eager loading
+    decoupling
+    testing
+    logging
+        lgtm
+    deps
+
+AI-GenAI
+    sample script
+    how tools work
+    type of edges (i.e conditional, seq, prlel, iter)
+    memory
+    vectordb - retrival methods (for different docs)
+
+
+
+Docker builds
+    multistage
+errors 
+    pod crash loop back
+    fetching secrets
+    node limit
+    centralized login sol -> datadog
